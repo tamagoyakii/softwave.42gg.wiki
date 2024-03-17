@@ -1,6 +1,6 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=cylinder&height=200&color=auto&text=2022%20Softwave&fontAlignY=40&fontColor=fff&desc=결과%20보고서&descSize=40&descAlignY=75)
+![header](https://capsule-render.vercel.app/api?type=rounded&height=150&color=auto&text=2022%20Softwave&fontAlignY=40&desc=결과%20보고서&descSize=30&descAlignY=75&fontSize=50)
 
 </div>
 
